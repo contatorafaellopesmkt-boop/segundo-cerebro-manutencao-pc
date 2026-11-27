@@ -138,8 +138,7 @@ Problemas na fonte podem se manifestar de duas formas: quando ela para de ligar 
 | **PC não dá sinal de vida, ventoinha da fonte não gira ou desliga em 1 segundo**     | **Fonte de Alimentação**[10] | Teste do clipe de papel no conector ATX e medição das linhas de tensão com multímetro[16][23]. |]
 * **Fonte citada:** `[Engenharia de Manutenção de Computadores: Requisitos Técnicos, Manutenção Preventiva, Térmica e Diagnóstico Telemétrico]`
 
-![Print da pergunta 2 com citação](<img width="1366" height="768" alt="pergunta 2" src="https://github.com/user-attachments/assets/460c850a-1660-44f6-ae89-2c1f2666eedf" />
-)
+![Print da pergunta 2 com citação](https://github.com/contatorafaellopesmkt-boop/segundo-cerebro-manutencao-pc/blob/main/pergunta%202.png?raw=true)
 
 ***Pergunta 3***
 Quais cuidados são obrigatórios antes de abrir o gabinete para evitar queima de componentes?]
