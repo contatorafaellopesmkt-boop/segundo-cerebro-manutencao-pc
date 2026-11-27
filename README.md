@@ -50,7 +50,7 @@ Qual é a frequência ideal para limpeza interna e troca da pasta térmica?]
 * **Limpeza e reaplicação:** A remoção do composto residual deve ser feita utilizando álcool isopropílico (90%+ ou 99%) com pano sem fiapos (*lint-free*) ou filtro de papel[11][12], aplicando em seguida uma quantidade adequada (como uma gota do tamanho de uma ervilha no centro ou em "X", dependendo da arquitetura)]
 * **Fonte citada:** `[Complete CompTIA® A+ Guide to PCs, Sixth Edition]`
 
-![Print da pergunta 1 com citação]https://github.com/contatorafaellopesmkt-boop/segundo-cerebro-manutencao-pc/blob/main/pergunta%201.png?raw=true)
+![Print da pergunta 1 com citação](https://github.com/contatorafaellopesmkt-boop/segundo-cerebro-manutencao-pc/blob/main/pergunta%201.png?raw=true)
 
 ***Pergunta 2***
 Como diagnosticar se um PC que não dá vídeo tem problema na memória RAM ou na fonte?
